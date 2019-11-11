@@ -7,7 +7,7 @@
 
 Name:           perl-Archive-Tar
 Version:        2.30
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        A module for Perl manipulation of .tar files
 License:        GPL+ or Artistic
 URL:            https://metacpan.org/release/Archive-Tar
@@ -109,6 +109,9 @@ make test
 
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 2.30-2
+- Rebuild with enable hardening (bug #1636329)
+
 * Tue Jun 19 2018 Jitka Plesnikova <jplesnik@redhat.com> - 2.30-1
 - 2.30 bump
 
